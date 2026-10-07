@@ -1,5 +1,5 @@
 ---
-title:          "Retrospective and Structurally Informed Exploration via Cross-task Successor Feature Similarity"
+title:          "FODMP: Fast One-Step Diffusion of Movement Primitives Generation for Time-Dependent Robot Actions"
 date:           2026-07-19 00:01:00 +0800
 selected:       true
 pub:            "arXiv"
